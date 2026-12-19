@@ -1,0 +1,1 @@
+var e=e=>e.style.setProperty(`--fill`,`${(+e.value-e.min)/(+e.max-e.min)*100}%`);export{e as t};
